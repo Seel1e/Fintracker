@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "FinanceApp",
+    "slug": "financeapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B0B12"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.personal.financeapp",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Authenticate to access your finances"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B12"
+      },
+      "package": "com.personal.financeapp"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#7C6FF7"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow FinanceApp to use Face ID to secure your financial data."
+        }
+      ]
+    ],
+    "scheme": "financeapp",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
